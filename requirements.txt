@@ -1,0 +1,9 @@
+PySide6
+rapidocr-onnxruntime
+pypinyin
+rapidfuzz
+imagehash
+pillow
+numpy
+pywin32
+Send2Trash
